@@ -5,19 +5,29 @@ export default function ProfileCard() {
 
   const tabs = ["About Me", "Experiences", "Recommended"];
 
-  const about = `Hello! I'm Dave, your sales rep here from Salesforce. I've been
-working at this awesome company for 3 years now.\n\nI was born and
-raised in Albany, NY & have been living in Santa Carla for the past 10
-years with my wife Tiffany and my 4 year old twin daughters — Emma and
-Ella. Both of them are just starting school, so my calendar is usually
-blocked between 9–10 AM. This is a...`;
+  const about = `Hello! I'm Rahul Bandekar, a passionate Frontend Developer with hands-on experience in ReactJS and Tailwind CSS. 
+I love building clean, responsive, and interactive user interfaces that deliver great user experiences.
+I’ve completed a 4-month internship as a React Developer at EEJAK Technologies Pvt. Ltd., where I worked on an LMS (Learning Management System) dashboard project using ReactJS, Tailwind CSS, and libraries like Material UI and PrimeReact.
+Apart from coding, I enjoy learning about design systems, exploring UI animations, and improving performance in web applications. I believe in continuous learning and practical problem-solving.`;
 
-  const experiences = `3 years at Salesforce\nWorked with enterprise
-clients to streamline CRM adoption and increase close rates across the
-EMEA region.`;
+const experiences = `• Frontend Developer Intern — EEJAK Technologies Pvt. Ltd. (Jan 2025 – Apr 2025)
+- Developed dashboards for Student, Admin, and Super Admin using ReactJS and Tailwind CSS.
+- Implemented charts, calendars, and responsive layouts.
+- Built a dynamic text editor with digital certificate generation and signature upload features.
 
-  const recommended = `Recommended reads:\n• The Sales Acceleration
-Formula\n• Atomic Habits\n• Never Split The Difference`;
+• Full-Stack Developer (Freelance/Projects)
+- Worked on multiple personal projects using the MERN stack.
+- Integrated payment gateways like Razorpay and Stripe.
+- Designed and developed websites such as FitFocus (Fitness Blog), Starthefunkup (Luxury Fashion Store), and Lord Of Bobba (Drink Brand Website).`;
+
+
+const recommended = `Recommended Resources:
+• Clean Code by Robert C. Martin
+• The Pragmatic Programmer by Andrew Hunt
+• JavaScript: The Good Parts by Douglas Crockford
+• YouTube: Thapa Technical — ReactJS Tutorials
+• Platform: Frontend Mentor — for UI practice`;
+
 
   return (
     <div className="flex items-center justify-center rounded-2xl">

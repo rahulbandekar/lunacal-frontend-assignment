@@ -1,5 +1,4 @@
 import React from "react";
-import WidgetAbout from "./WidgetAbout";
 import WidgetGallery from "./WidgetGallery";
 import ProfileCard from "./ProfileCard";
 
